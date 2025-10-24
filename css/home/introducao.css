@@ -1,0 +1,74 @@
+.introducao-bg{
+    background: var(--c12);
+    color: var(--c0);
+    box-shadow: inset  0 -120px 0   var(--c0); /*inset: sombra interna(valor do top), 0 é o valor pra direita, e -120px é o valor de baixo, como é cor branca da a impressao que a imagem esta furando o conteiner, 0 e o valor da esquerda  */
+}
+
+.introducao{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0px 40px;
+
+    
+
+}
+
+.introducao-conteudo{
+    align-self: end; /*isso mais o padding de 200, faz com que fique um pouco acima do final e um pouco antes do centro, padding de 200 pra compensar a sobra interna de 120px */
+    padding-bottom: 200px;
+}
+
+.introducao img{
+    border-radius: 4px;
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+.introducao h1{
+    padding-bottom: 32px;
+
+}
+
+
+.introducao p {
+    margin-bottom: 20px;
+    color: var(--c5);
+    
+}
+
+
+
+
+@media(max-width:800px){
+    .introducao{
+        grid-template-columns: 1fr;
+        gap: 32px;
+
+    }
+    .introducao-conteudo{
+        padding-bottom: 0px;
+    }
+    .introducao h1{
+        padding-bottom: 16px;
+    }
+    .introducao-bg{
+        background-color: var(--c11);
+        box-shadow: inset 0 -60px var(--c0);
+        padding-top: 40px;
+
+    }
+
+    .introducao img{
+        height: 300px;
+        width: 100%;
+    }
+
+      .introducao h1  {
+        font-size: 1.5rem;
+    }
+    .introducao p {
+        font-size: 1.125rem;
+    }
+}
+
